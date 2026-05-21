@@ -1,0 +1,6 @@
+{
+  "hook_event_name": "Stop",
+  "cwd": "/workspace/shop",
+  "skill": "grill-with-docs",
+  "summary": "Decision: use Redis streams for billing retries.\nPrefer pytest fixtures over mutable module globals.\nNever commit generated SDK clients."
+}

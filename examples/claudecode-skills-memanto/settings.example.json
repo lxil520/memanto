@@ -1,0 +1,34 @@
+{
+  "hooks": {
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python examples/claudecode-skills-memanto/claudecode_skills_memanto.py --store .memanto-skills/memory.jsonl hook"
+          }
+        ]
+      }
+    ],
+    "UserPromptExpansion": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python examples/claudecode-skills-memanto/claudecode_skills_memanto.py --store .memanto-skills/memory.jsonl hook"
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python examples/claudecode-skills-memanto/claudecode_skills_memanto.py --store .memanto-skills/memory.jsonl hook"
+          }
+        ]
+      }
+    ]
+  }
+}
